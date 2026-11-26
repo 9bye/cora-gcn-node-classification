@@ -58,11 +58,3 @@ To visualize how neighborhood aggregation shapes node representations, hidden em
 References
 
     Kipf, T. N., & Welling, M. (2017). Semi-Supervised Classification with Graph Convolutional Networks. ICLR.
-
-
----
-
-### Чек-лист перед `git push`:
-1. В Colab сделайте **Runtime $\rightarrow$ Restart session and run all**, чтобы у всех ячеек в `.ipynb` была ровная нумерация (`[1]`, `[2]`, `[3]`...).
-2. Положите оба графика в папку `assets/` под именами `training_curves.png`[cite: 3] и `embeddings_evolution.png`[cite: 2].
-3. Замените `<your-username>` в `README.md` на ваш логин GitHub.
