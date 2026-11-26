@@ -1,0 +1,17 @@
+# Datasets & Artifacts
+data/
+artifacts/
+*.pth
+*.pt
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
